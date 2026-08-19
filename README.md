@@ -1,3 +1,5 @@
+
+
 # Prompt Optimizer
 ![](https://mingmingruyue-hz.oss-cn-hangzhou.aliyuncs.com/2025/20260115214735190.png)
 
@@ -42,7 +44,7 @@
 | OpenRouter | openrouter.ai | google/gemini-3-flash-preview | [官网](https://openrouter.ai/) |
 | 阿里云百炼 | dashscope.aliyuncs.com | qwen3-max | [官网](https://www.aliyun.com/product/bailian) |
 | 硅基流动 | api.siliconflow.cn | deepseek-ai/DeepSeek-V3.2 | [官网](https://cloud.siliconflow.cn/) |
-| CherryIN | open.cherryin.cc | gpt-4o | [官网](https://open.cherryin.ai/console) |
+| CherryIN | open.cherryin.cc | google/gemini-3-pro-preview | [官网](https://open.cherryin.ai/console) |
 | 火山引擎 | ark.cn-beijing.volces.com |doubao-seed-1-6-flash-250828 | [官网](https://console.volcengine.com/ark) |
 | AntChat | antchat.alipay.com | Kimi-K2-Instruct-0905 | - |
 | OpenAI 兼容 | 自定义 | 自定义 | - |
